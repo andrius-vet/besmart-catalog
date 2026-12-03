@@ -1,6 +1,6 @@
 {
   "playlistId": "PLP3kvqg_Ut86XLzvecfP5R9-Q8zZP475_",
-  "generatedAt": "2026-12-02T10:02:20.321974Z",
+  "generatedAt": "2026-12-03T14:25:22.818739Z",
   "items": [
     {
       "id": "WbTj59s2cKw",
@@ -520,6 +520,24 @@
       "title": "Playing Phish Live at East Iris Studios: Back on the Train",
       "url": "https://www.youtube.com/watch?v=afzbCQx-rV0",
       "thumbnail": "https://i.ytimg.com/vi/afzbCQx-rV0/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBs6ilAhEwJ0gOS58aSyd5SIxQemQ",
+      "type": "youtube_video",
+      "categories": [],
+      "lang": null
+    },
+    {
+      "id": "-Uo7ROq3zAg",
+      "title": "Playing The Doors Live at East Iris Studios: Back Door Man",
+      "url": "https://www.youtube.com/watch?v=-Uo7ROq3zAg",
+      "thumbnail": "https://i.ytimg.com/vi/-Uo7ROq3zAg/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAOcchUqZ4t6L1O1YFW-GQtX_D5fw",
+      "type": "youtube_video",
+      "categories": [],
+      "lang": null
+    },
+    {
+      "id": "yMt8ZK5jtAs",
+      "title": "I Went to NYC to Play a Show... Then This Happened on the Street",
+      "url": "https://www.youtube.com/watch?v=yMt8ZK5jtAs",
+      "thumbnail": "https://i.ytimg.com/vi/yMt8ZK5jtAs/hqdefault_custom_1.jpg?sqp=CLz3xdgG-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLApnrz5h5WRKjLRp1Fs1zbTs6kSFQ",
       "type": "youtube_video",
       "categories": [],
       "lang": null

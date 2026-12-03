@@ -1,6 +1,6 @@
 {
   "playlistId": "PLP3kvqg_Ut87viE8033dqeeFA2_jAaO93",
-  "generatedAt": "2026-12-02T10:02:44.039539Z",
+  "generatedAt": "2026-12-03T14:25:47.817993Z",
   "items": [
     {
       "id": "lfHXSdBPVBM",
@@ -889,6 +889,15 @@
       "title": "How to Play “Green River” by Creedence Clearwater Revival • Full Breakdown",
       "url": "https://www.youtube.com/watch?v=iZhLM2IOcMM",
       "thumbnail": "https://i.ytimg.com/vi/iZhLM2IOcMM/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDOh91C_atbK6QTFBp0keMz7PV4IQ",
+      "type": "youtube_video",
+      "categories": [],
+      "lang": null
+    },
+    {
+      "id": "i8nVt_RCvaI",
+      "title": "How to Play “Fire” by Jimi Hendrix • Full Breakdown",
+      "url": "https://www.youtube.com/watch?v=i8nVt_RCvaI",
+      "thumbnail": "https://i.ytimg.com/vi/i8nVt_RCvaI/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBB58zwleKdo0dUdV7K1O317KVelA",
       "type": "youtube_video",
       "categories": [],
       "lang": null

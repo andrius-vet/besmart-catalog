@@ -1,6 +1,6 @@
 {
   "playlistId": "PLP3kvqg_Ut86bwE3PjUtABl4g7pu9opdP",
-  "generatedAt": "2026-12-02T10:02:40.411314Z",
+  "generatedAt": "2026-12-03T14:25:44.264248Z",
   "items": [
     {
       "id": "4IcSpp7P48c",
@@ -1240,6 +1240,15 @@
       "title": "Bruce Springsteen Dancing in the Dark Guitar Lesson + Tutorial",
       "url": "https://www.youtube.com/watch?v=J8aGyIdUdVo",
       "thumbnail": "https://i.ytimg.com/vi/J8aGyIdUdVo/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAr9Ku6I12FI3MidbxQXGbXE5dqhQ",
+      "type": "youtube_video",
+      "categories": [],
+      "lang": null
+    },
+    {
+      "id": "jZoi5-i3qDo",
+      "title": "How to Play Fleetwood Mac's \"Everywhere\" on Guitar • Easy & Full Versions",
+      "url": "https://www.youtube.com/watch?v=jZoi5-i3qDo",
+      "thumbnail": "https://i.ytimg.com/vi/jZoi5-i3qDo/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB9AxsfnufCoHKdg7EII9mmDy2ohg",
       "type": "youtube_video",
       "categories": [],
       "lang": null

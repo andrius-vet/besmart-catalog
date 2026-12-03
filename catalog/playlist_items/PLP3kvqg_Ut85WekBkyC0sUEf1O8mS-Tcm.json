@@ -1,6 +1,6 @@
 {
   "playlistId": "PLP3kvqg_Ut85WekBkyC0sUEf1O8mS-Tcm",
-  "generatedAt": "2026-12-02T10:02:35.575212Z",
+  "generatedAt": "2026-12-03T14:25:39.044563Z",
   "items": [
     {
       "id": "KmrT04VwdsE",
@@ -1069,6 +1069,15 @@
       "title": "Taylor Swift All Too Well Guitar Lesson + Tutorial",
       "url": "https://www.youtube.com/watch?v=feLr1bNbf7Y",
       "thumbnail": "https://i.ytimg.com/vi/feLr1bNbf7Y/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCqfB6N4TxRJ8B_ZDfMi9opwsUuXA",
+      "type": "youtube_video",
+      "categories": [],
+      "lang": null
+    },
+    {
+      "id": "gvDacZBqZsA",
+      "title": "How to Play “Moves Like Jagger” by Maroon 5 • Funky Chord Lesson",
+      "url": "https://www.youtube.com/watch?v=gvDacZBqZsA",
+      "thumbnail": "https://i.ytimg.com/vi/gvDacZBqZsA/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDflCt7T4s9eZRQEfsVLEIBTrN8xw",
       "type": "youtube_video",
       "categories": [],
       "lang": null
