@@ -1,6 +1,6 @@
 {
   "playlistId": "PLJ9pJMZ_ZCLcChn_W3bx7Yfvr-xF8NA8V",
-  "generatedAt": "2026-12-20T03:33:14.912963Z",
+  "generatedAt": "2026-12-20T16:46:51.584073Z",
   "items": [
     {
       "id": "KWtoJ_bKSUY",
@@ -142,6 +142,15 @@
       "title": "I Wrote a Christmas Song! 🎄 The Gift of Christmas - Guitar Lesson [Let's Learn it Together!]",
       "url": "https://www.youtube.com/watch?v=Xo6ZaMahNvU",
       "thumbnail": "https://i.ytimg.com/vi/Xo6ZaMahNvU/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAb9dsqkaubvjDjbXcT1v_R5SwP7A",
+      "type": "youtube_video",
+      "categories": [],
+      "lang": null
+    },
+    {
+      "id": "psVVjuM8_uk",
+      "title": "Christmas Guitar Song Play Along [Let's Play 8 Christmas Songs Together!]",
+      "url": "https://www.youtube.com/watch?v=psVVjuM8_uk",
+      "thumbnail": "https://i.ytimg.com/vi/psVVjuM8_uk/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBtUV5EFQr2L1chT8BVLReqE8zzuA",
       "type": "youtube_video",
       "categories": [],
       "lang": null
